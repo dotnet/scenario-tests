@@ -1,6 +1,6 @@
 {
   "tools": {
-    "dotnet": "10.0.115",
+    "dotnet": "10.0.116",
     "runtimes": {
       "dotnet": [
         "8.0.0",
@@ -10,9 +10,9 @@
     }
   },
   "msbuild-sdks": {
-    "Microsoft.DotNet.Arcade.Sdk": "10.0.0-beta.26602.111"
+    "Microsoft.DotNet.Arcade.Sdk": "10.0.0-beta.26629.118"
   },
   "sdk": {
-    "version": "10.0.115"
+    "version": "10.0.116"
   }
 }
